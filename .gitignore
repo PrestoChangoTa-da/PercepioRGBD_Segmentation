@@ -1,0 +1,21 @@
+# Dataset and captures
+color/
+depth/
+points/
+camera_info/
+Box-IS/
+datasets/
+*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# Ultralytics training outputs
+runs/
+yolov8*.pt
+FastSAM*.pt
+
+# Virtual environments
+venv/
+.env/
